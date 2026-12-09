@@ -14,10 +14,10 @@
 Software developer who enjoys building real products — and always learning something new.
  
 ---
-<div align="center">
+<!-- <div align="center">
 <img src="https://c4.wallpaperflare.com/wallpaper/613/663/626/anime-hunter-x-hunter-gon-css-killua-zoldyck-wallpaper-thumb.jpg" width="100%" alt="banner" />
 </div>
----
+--- -->
  
 ### 📊 GitHub Stats
  
